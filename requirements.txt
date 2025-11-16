@@ -1,0 +1,7 @@
+streamlit==1.28.0
+pandas
+matplotlib
+seaborn
+pymongo
+scikit-learn
+python-dotenv
